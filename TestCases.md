@@ -15,7 +15,7 @@ Make sure you can't access the text-snippet form without logged in.
 ***
 
 ### Test case 1.1: Access text-snippet when logged in.
-Make sure you can see how many characters are left when logged in.
+Make sure you can see how many characters left you can write on the wall, when logged in.
 
 #### Input:
 * Navigate to login
