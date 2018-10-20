@@ -24,3 +24,15 @@ Make sure you can see how many characters left you can write on the wall, when l
 
 #### Output:
 * the text "Theres room for 0-50 more letters", is shown.
+
+
+***
+***
+
+### Test case 1.2: Reset the wall of text-snippets by filling in the remaining characters.
+Make sure to write in the amount of remaining letters and not more or less.
+
+#### Input:
+* "Theres room for 6 more letters"
+
+#### Output
