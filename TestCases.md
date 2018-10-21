@@ -83,3 +83,18 @@ Make sure the text-wall doesn't duplicate last text-snippet on page reload.
 
 #### Output
 * Don't see "Hello" duplicated again on the wall.
+
+***
+***
+
+### Test case 1.6: Can't write more than amount of left letters.
+Make sure you can't write more than the remaining amount of letters left.
+
+#### Input:
+* Logged in
+* Message: "Theres room for 5 more letters"
+* Write "Beatless", press on "Click".
+
+#### Output
+* Message "Theres room for 5 more letters"
+* Message "You Wrote 8 letters, exceeding the limit of 5 letters left"
