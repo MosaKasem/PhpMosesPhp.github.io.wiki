@@ -34,6 +34,7 @@ Make sure you can see how many characters left you can write on the wall, when l
 Make sure you can see the text snippet before it resets.
 
 #### Input:
+* Logged in
 * Message: "Theres room for 4 more letters"
 * Write "here", press on "Click"
 * Reload page by url.
