@@ -9,3 +9,4 @@
 7. Wanted to implement a database but was convinced that it wasn't necessary, so I put it aside despite having starting with a database when I first started on the assignment I was implementing one, still have it on the digitalocean server too, might implement it some other time.
 8. Hard time knowing what's best practice and what is not.
 9. Can't get Postman passed the login phase, it will have to be manual testing.
+10. Error reporting is off on the public server, but they're in the local one so keep that in mind.
