@@ -1,5 +1,3 @@
-# Manual testing
-
 ```Javascript
 Author: Mosa Kasem Rasol
 Date: 21-10-2018
