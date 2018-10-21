@@ -68,3 +68,17 @@ Make sure no white-space is on the wall.
 #### Output
 * Message: "Can't submit an empty field! Write something!"
 * No white-space
+
+***
+***
+
+### Test case 1.5: Prevent last text-snippet to be duplicated on page-reload.
+Make sure the text-wall doesn't duplicate last text-snippet on page reload.
+
+#### Input:
+* Logged in
+* Write "Hello", press on "Click"
+* Reload page (f5)
+
+#### Output
+* Don't see "Hello" again
