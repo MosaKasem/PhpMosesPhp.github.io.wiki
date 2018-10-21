@@ -1,10 +1,11 @@
+
+***
+
 ```Javascript
 Author: Mosa Kasem Rasol
 Date: 21-10-2018
 Planned: 5 test cases
 ```
-
-***
 
 Test case 1.0 |  Access text-snippet only when logged in
 ------------- | ----------------------------------------
