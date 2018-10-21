@@ -82,4 +82,4 @@ Make sure the text-wall doesn't duplicate last text-snippet on page reload.
 * Reload page (f5)
 
 #### Output
-* Don't see "Hello" again
+* Don't see "Hello" duplicated again on the wall.
