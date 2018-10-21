@@ -48,7 +48,7 @@ Make sure there's no tags that can slip through the form input.
 
 #### Input:
 * Logged in
-* Write "<h1>Hi", press on "Click"
+* Write `"<h1>Hi"`, press on "Click"
 
 #### Output
 * Message: "The field only accepts word or numbers!"
