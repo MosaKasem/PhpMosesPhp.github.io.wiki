@@ -5,6 +5,7 @@
 Make sure you can't access the text-snippet form without logged in.
 
 #### Input:
+* Not logged-in
 * Navigate to login
 
 #### Output:
