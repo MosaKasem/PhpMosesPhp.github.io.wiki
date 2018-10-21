@@ -6,6 +6,4 @@
 4. I know I can improve the app/code, I know I can do better, but time is of the essence, and we had very little of that.
 5. as I was developing the own implementation, I started to realize the hindrance/weakness of the language, and to come around it, the codestack recommended javascript implementation, and ofc that wasn't a choice here, which lead to some steps forward was like 2-3 steps back which led to having hard time figuring out what to do for own implementation.
 6. I wanted to expand the application, with limitations and prevent spam but that's not manageable on php since it's server-sided, new ideas started to flow as we are nearing the deadline.
-7. Wanted to implement a database but was convinced that it wasn't necessary, so I put it aside despite having starting with the assignment I was implementing one, still have it on the digitalocean server too, might implement it some other time.
-
-[Test-cases](https://github.com/MosaKasem/PhpMosesPhp.github.io/wiki/TestCases)
+7. Wanted to implement a database but was convinced that it wasn't necessary, so I put it aside despite having starting with a database when I first started on the assignment I was implementing one, still have it on the digitalocean server too, might implement it some other time.
